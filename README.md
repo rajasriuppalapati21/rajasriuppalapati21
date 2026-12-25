@@ -4,10 +4,9 @@
 
 ### Biotechnology Undergraduate | Computational Biology | Molecular Biology | Bioinformatics
 
-I am a Biotechnology undergraduate at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad, India**, interested in understanding biological systems through molecular research and computational approaches.
-My interests span **genetics, genomics, molecular biology, bioinformatics, microbiology, cancer biology, and AI in life sciences**. I am particularly curious about how computational tools can complement experimental research to investigate complex biological questions.
+I am a Biotechnology undergraduate at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad, India, interested in understanding biological systems through molecular research and computational approaches.
+My interests span genetics, genomics, molecular biology, bioinformatics, microbiology, cancer biology, and AI in life sciences. I am particularly curious about how computational tools can complement experimental research to investigate complex biological questions.
 I aim to strengthen my scientific foundation, expand my technical abilities, and gain exposure to diverse areas of research.
----
 
 ## Research Interests
 
@@ -18,7 +17,6 @@ I aim to strengthen my scientific foundation, expand my technical abilities, and
 - **Computational Biology** — Computational methods for investigating biological systems.
 - **AI in Life Sciences** — Applications of artificial intelligence and machine learning in biological research.
 - **Microbiology** — Microbial systems and their applications in biotechnology.
----
 
 ## Projects & Technical Work
 
@@ -42,14 +40,12 @@ A Python-based project involving DNA sequences obtained from the NCBI database, 
 **Technologies:** Python, Biopython, Pandas, Matplotlib.
 
 [View Project on GitHub →](https://github.com/rajasriuppalapati21/DNA-Sequence-Analyzer)
----
 
 ## Research & Laboratory Experience
 
 ### Microbiology Internship — Therdose Pharma
 
 Completed an internship in the Microbiology Department, gaining exposure to pharmaceutical laboratory practices and applied microbiology.
----
 
 ## Technical Skills
 
@@ -62,7 +58,6 @@ Completed an internship in the Microbiology Department, gaining exposure to phar
 | Version Control | Git, GitHub |
 | Bioinformatics | NCBI, DNA Sequence Analysis |
 | Biological Computing | Biopython |
----
 
 ## Scientific Outlook
 
@@ -75,7 +70,6 @@ I aim to develop:
 - Adaptability towards new concepts and research tools.
 - An interdisciplinary perspective on biological problems.
 - An appreciation for accuracy and reproducibility in research.
----
 
 ## Areas of Future Exploration
 
@@ -90,14 +84,12 @@ I hope to further explore:
 - Interdisciplinary life sciences research.
 
 I am particularly interested in opportunities that bring experimental and computational approaches together.
----
 
 ## Education
 
 **Bachelor of Technology (B.Tech) — Biotechnology**
 Chaitanya Bharathi Institute of Technology (CBIT)  
 Hyderabad, Telangana, India
----
 
 ## Let's Connect
 
