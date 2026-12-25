@@ -1,16 +1,122 @@
-## Hi there 👋
+<img width="1503" height="640" alt="image" src="https://github.com/user-attachments/assets/4a014bf2-1c51-4a29-b51a-8ab5e0220675" />
 
-<!--
-**rajasriuppalapati21/rajasriuppalapati21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Uppalapati Rajasri
 
-Here are some ideas to get you started:
+### Biotechnology Undergraduate | Computational Biology | Molecular Biology | Bioinformatics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Biotechnology undergraduate at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad, India**, interested in understanding biological systems through molecular research and computational approaches.
+
+My interests span **genetics, genomics, molecular biology, bioinformatics, microbiology, cancer biology, and AI in life sciences**. I am particularly curious about how computational tools can complement experimental research to investigate complex biological questions.
+
+I aim to strengthen my scientific foundation, expand my technical abilities, and gain exposure to diverse areas of research.
+
+---
+
+## Research Interests
+
+- **Molecular Biology** — Cellular processes, molecular interactions, and gene regulation.
+- **Genetics & Genomics** — Gene function, genetic variation, inheritance, and genomic organization.
+- **Cancer Biology** — Molecular mechanisms of cancer and disease-associated genetic changes.
+- **Bioinformatics** — Biological sequence analysis, genomic databases, and data interpretation.
+- **Computational Biology** — Computational methods for investigating biological systems.
+- **AI in Life Sciences** — Applications of artificial intelligence and machine learning in biological research.
+- **Microbiology** — Microbial systems and their applications in biotechnology.
+
+---
+
+## Projects & Technical Work
+
+### DNA Sequence Analyzer
+
+**Bioinformatics | Computational Biology | Sequence Analysis**
+
+A Python-based project involving DNA sequences obtained from the NCBI database, explored through fundamental sequence analysis methods.
+
+**Key Features:**
+- FASTA sequence parsing.
+- Nucleotide composition analysis (A, T, G, C).
+- GC and AT content calculation.
+- GC skew analysis.
+- Reverse complement generation.
+- DNA-to-RNA transcription.
+- Codon frequency analysis.
+- DNA translation into amino acids.
+- Sequence data visualization.
+
+**Technologies:** Python, Biopython, Pandas, Matplotlib.
+
+[View Project on GitHub →](https://github.com/rajasriuppalapati21/DNA-Sequence-Analyzer)
+
+---
+
+## Research & Laboratory Experience
+
+### Microbiology Internship — Therdose Pharma
+
+Completed an internship in the Microbiology Department, gaining exposure to pharmaceutical laboratory practices and applied microbiology.
+
+---
+
+## Technical Skills
+
+| Area | Tools & Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Computational Platforms | Jupyter Notebook, Google Colab |
+| Version Control | Git, GitHub |
+| Bioinformatics | NCBI, DNA Sequence Analysis |
+| Biological Computing | Biopython |
+
+---
+
+## Scientific Outlook
+
+I view research as a continuous process of questioning, investigation, and discovery. I value the patience involved in scientific exploration, from developing an idea and conducting investigations to interpreting results and understanding unexpected outcomes.
+
+I aim to develop:
+- Strong analytical and problem-solving abilities.
+- A deeper understanding of scientific methodologies.
+- Practical experience with experimental and computational techniques.
+- Adaptability towards new concepts and research tools.
+- An interdisciplinary perspective on biological problems.
+- An appreciation for accuracy and reproducibility in research.
+
+---
+
+## Areas of Future Exploration
+
+I hope to further explore:
+
+- Computational genomics and biological data analysis.
+- Molecular mechanisms of human diseases.
+- Cancer biology and molecular genetics.
+- Gene expression and regulation.
+- Advanced bioinformatics and sequence analysis.
+- AI/ML applications in computational biology.
+- Interdisciplinary life sciences research.
+
+I am particularly interested in opportunities that bring experimental and computational approaches together.
+
+---
+
+## Education
+
+**Bachelor of Technology (B.Tech) — Biotechnology**
+
+Chaitanya Bharathi Institute of Technology (CBIT)  
+Hyderabad, Telangana, India
+
+---
+
+## Let's Connect
+
+Always open to connecting with students, researchers, and professionals interested in biotechnology, computational biology, and scientific research.
+
+- **GitHub:** [rajasriuppalapati21](https://github.com/rajasriuppalapati21)
+- **LinkedIn:** [Uppalapati Rajasri](https://www.linkedin.com/in/rajasri-uppalapati-b71819404/)
+
+---
+
+*Driven by scientific curiosity, committed to continuous learning, and motivated by research.*
