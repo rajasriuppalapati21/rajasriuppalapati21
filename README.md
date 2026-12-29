@@ -20,7 +20,7 @@ I aim to strengthen my scientific foundation, expand my technical abilities, and
 
 ## Projects & Technical Work
 
-### DNA Sequence Analyzer
+**1. DNA Sequence Analyzer**
 
 **Bioinformatics | Computational Biology | Sequence Analysis**
 
@@ -41,7 +41,7 @@ A Python-based project involving DNA sequences obtained from the NCBI database, 
 
 [View Project on GitHub →](https://github.com/rajasriuppalapati21/DNA-Sequence-Analyzer)
 
-### FASTA File Reader
+**2. FASTA File Reader**
 
 **Bioinformatics | Computational Biology | Sequence Analysis**
 
@@ -59,9 +59,7 @@ A Python-based project designed to read and analyse FASTA files, extracting sequ
 
 [View Project on GitHub →](https://github.com/rajasriuppalapati21/FASTA-File-Reader)
 
----
-
-### Immune Cell Expression Analysis
+**3. Immune Cell Expression Analysis**
 
 **Computational Biology | Single-Cell RNA Sequencing | Gene Expression Analysis**
 
