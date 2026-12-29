@@ -1,9 +1,4 @@
 <img width="1503" height="640" alt="image" src="https://github.com/user-attachments/assets/4a014bf2-1c51-4a29-b51a-8ab5e0220675" />
-<p align="left">
-  <a href="https://www.linkedin.com/in/rajasri-uppalapati-b71819404/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-</p>
 
 # Hello, I'm Uppalapati Rajasri
 
