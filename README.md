@@ -41,6 +41,47 @@ A Python-based project involving DNA sequences obtained from the NCBI database, 
 
 [View Project on GitHub →](https://github.com/rajasriuppalapati21/DNA-Sequence-Analyzer)
 
+### FASTA File Reader
+
+**Bioinformatics | Computational Biology | Sequence Analysis**
+
+A Python-based project designed to read and analyse FASTA files, extracting sequence information and performing basic sequence-level analysis.
+
+**Key Features:**
+
+- FASTA file reading and parsing.
+- Extraction of sequence headers.
+- Identification and counting of sequences.
+- Calculation of individual sequence lengths.
+- Basic analysis of FASTA sequence data.
+
+**Technologies:** Python, Biopython, Google Colab.
+
+[View Project on GitHub →](https://github.com/rajasriuppalapati21/FASTA-File-Reader)
+
+---
+
+### Immune Cell Expression Analysis
+
+**Computational Biology | Single-Cell RNA Sequencing | Gene Expression Analysis**
+
+A computational biology project involving the analysis of 700 tissue-derived immune cells from a publicly available single-cell RNA sequencing dataset to explore gene-expression patterns and cellular heterogeneity.
+
+**Key Features:**
+
+- Selection of 700 cells from an integrated dataset of 20 donors.
+- Quality control and preprocessing of single-cell data.
+- Gene expression normalisation and highly variable gene identification.
+- Dimensionality reduction using PCA.
+- Leiden clustering to identify cellular groupings.
+- UMAP visualisation of cell clusters.
+- Marker-gene analysis using dot plots and heatmaps.
+- Preliminary biological interpretation of identified clusters.
+
+**Technologies:** Python, Scanpy, AnnData, Pandas, NumPy, Matplotlib, Seaborn.
+
+[View Project on GitHub →](https://github.com/rajasriuppalapati21/Immune-Cell-Expression-Analysis)
+
 ## Research & Laboratory Experience
 
 ### Microbiology Internship — Therdose Pharma
